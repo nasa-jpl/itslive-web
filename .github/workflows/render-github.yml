@@ -6,6 +6,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-22.04
+    env:
+      CATALOG_URL: s3://its-live-data/datacubes/timeseries/cubes/catalog.json
     concurrency:
       group: ${{ github.workflow }}-${{ github.ref }}
     steps:

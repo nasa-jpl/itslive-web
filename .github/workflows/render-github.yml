@@ -1,17 +1,13 @@
 on:
   push:
     branches:
-      - dev  # Only deploy the dev branch to GitHub Pages
-
-permissions:
-  contents: write
+      - main  # Set a branch to deploy
 
 jobs:
   deploy:
     runs-on: ubuntu-22.04
     concurrency:
-      group: github-pages
-      cancel-in-progress: true
+      group: ${{ github.workflow }}-${{ github.ref }}
     steps:
       - uses: actions/checkout@v3
         with:

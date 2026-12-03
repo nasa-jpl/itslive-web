@@ -1,14 +1,10 @@
 name: Sync to S3
 
 on:
-  workflow_run:
-    workflows: ["Build and Push"]
-    types:
-      - completed
+  workflow_dispatch:
 
 jobs:
   deploy:
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout gh-pages

@@ -3,7 +3,7 @@
 	url = https://github.com/betolink/hugo-theme-introduction.git
 [submodule "mappin-itslive-embed"]
 	path = mappin-itslive-embed
-	url = https://github.com/fahnestockj/mappin-itslive-embed.git
+	url = https://github.com/betolink/mappin-itslive-embed.git
 [submodule "mappin"]
 	path = mappin
-	url = https://github.com/fahnestockj/mappin.git
+	url = https://github.com/betolink/mappin.git
